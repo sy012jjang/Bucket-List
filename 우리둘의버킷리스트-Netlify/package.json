@@ -1,0 +1,9 @@
+{
+  "name": "couple-bucket-list",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {"@netlify/blobs": "11.1.15"},
+  "engines": {"node": ">=20"},
+  "scripts": {"build":"node -e \"console.log('Static HTML is ready')\""}
+}
